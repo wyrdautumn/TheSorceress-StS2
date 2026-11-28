@@ -56,7 +56,7 @@ public static class SorceressEpochUnlockPatches
     [HarmonyPostfix]
     public static void SorceressEliteEpochPostfix(ProgressSaveManager __instance, Player localPlayer)
     {
-        if (!(localPlayer.Character is Character.TheSorceressMod) || localPlayer.UnlockState.IsEpochRevealed<Sorceress3Epoch>())
+        if (!(localPlayer.Character is Character.TheSorceressMod))
             return;
 
         try
@@ -77,8 +77,6 @@ public static class SorceressEpochUnlockPatches
                         break;
                     }
                 }
-                if (eliteWins >= 15)
-                    break;
             }
 
             if (eliteWins >= 15)
@@ -96,7 +94,7 @@ public static class SorceressEpochUnlockPatches
     [HarmonyPostfix]
     public static void SorceressBossEpochPostfix(ProgressSaveManager __instance, Player localPlayer)
     {
-        if (!(localPlayer.Character is Character.TheSorceressMod) || localPlayer.UnlockState.IsEpochRevealed<Sorceress2Epoch>())
+        if (!(localPlayer.Character is Character.TheSorceressMod))
             return;
 
         try
@@ -120,8 +118,6 @@ public static class SorceressEpochUnlockPatches
                         break;
                     }
                 }
-                if (bossWins >= 15)
-                    break;
             }
 
             if (bossWins >= 15)

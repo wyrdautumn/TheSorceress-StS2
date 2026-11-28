@@ -197,7 +197,7 @@
   "THESORCERESSMOD-SPARK_STEP.title": "火歩",
   "THESORCERESSMOD-SPELLBLADE.description": "自分のアタックすべてを[gold]魔術[/gold]にする。",
   "THESORCERESSMOD-SPELLBLADE.title": "魔法剣",
-  "THESORCERESSMOD-SPELL_RIPOSTE.description": "{Damage:diff()}ダメージを与える。\n敵がこのターンに攻撃する予定でないなら、[gold]点火準備[/gold]{PrimedPower:diff()}を付与する。",
+  "THESORCERESSMOD-SPELL_RIPOSTE.description": "敵はHPを{Damage:diff()}失う。\n敵がこのターンにアタックする予定でないなら、[gold]弱体[/gold]{VulnerablePower:diffI()}を付与する。",
   "THESORCERESSMOD-SPELL_RIPOSTE.title": "魔法の反撃",
   "THESORCERESSMOD-STORYTELLERS_FORM.description": "[gold]魔術[/gold]をプレイするたび、カリスマ{StorytellersFormPower:diff()}を得る。",
   "THESORCERESSMOD-STORYTELLERS_FORM.title": "語り部の構え",
