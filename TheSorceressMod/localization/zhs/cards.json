@@ -225,7 +225,7 @@
   "THESORCERESSMOD-TOP_DECK.title": "前戏准备",
   "THESORCERESSMOD-REVEALING_LIGHT.description": "所有敌人[gold]点燃[/gold]{PrimedPower:diff()}层。\n获得[gold]优势[/gold]。",
   "THESORCERESSMOD-REVEALING_LIGHT.title": "揭示之光",
-  "THESORCERESSMOD-SPELL_RIPOSTE.description": "敌人失去{Damage:diff()}点生命。\n如果敌人本回合为非攻击意图，则施加{VulnerablePower:diffI()}层[gold]易伤[/gold]。",
+  "THESORCERESSMOD-SPELL_RIPOSTE.description": "敌人失去{Damage:diff()}点生命。\n如果敌人本回合为非攻击意图，则施加{VulnerablePower:diff()}层[gold]易伤[/gold]。",
   "THESORCERESSMOD-SPELL_RIPOSTE.title": "乘虚而燃",
   "THESORCERESSMOD-LEFT_HAND_WEAPON.description": "造成{Damage:diff()}点伤害。",
   "THESORCERESSMOD-LEFT_HAND_WEAPON.title": "左手武器",
