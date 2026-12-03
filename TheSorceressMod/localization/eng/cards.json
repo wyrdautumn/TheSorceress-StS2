@@ -262,7 +262,7 @@
   "THESORCERESSMOD-FOOLS_FINISHER.title": "Fool's Finish",
   "THESORCERESSMOD-BEGUILING_WIT.description": "Gain {Block:diff()} [gold]Block[/gold].\nReset the costs of your [gold]Sleight[/gold] cards this turn.",
   "THESORCERESSMOD-BEGUILING_WIT.title": "Beguiling Wit",
-  "THESORCERESSMOD-BETRAYAL.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} damage for each [gold]Charisma[/gold] you have.\nLose all your [gold]Charisma[/gold].",
+  "THESORCERESSMOD-BETRAYAL.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} additional damage for each [gold]Charisma[/gold] you have.\nLose all your [gold]Charisma[/gold].",
   "THESORCERESSMOD-BETRAYAL.title": "Betrayal",
   "THESORCERESSMOD-FORCE_OF_PERSONALITY.description": "Double the effects of your [gold]Charisma[/gold].\nGain {CharismaPower:diff()} [gold]Charisma[/gold].",
   "THESORCERESSMOD-FORCE_OF_PERSONALITY.title": "Force of Personality",

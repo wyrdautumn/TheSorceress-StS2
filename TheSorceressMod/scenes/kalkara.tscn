@@ -120,7 +120,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, -121.14101)]
+"values": [Vector2(0, -138.141)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -279,7 +279,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.23333333, 1),
 "transitions": PackedFloat32Array(0.07694675, 0.058314607, 0.038473208),
 "update": 0,
-"values": [Vector2(0, -121.141), Vector2(70, -121.141), Vector2(0, -121.141)]
+"values": [Vector2(0, -138.141), Vector2(70, -138.141), Vector2(0, -138.141)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -306,7 +306,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.2, 1),
 "transitions": PackedFloat32Array(1.2311443, 0.12074282, 0.060371112),
 "update": 0,
-"values": [Vector2(0, -121.141), Vector2(-20, -131.141), Vector2(0, -121.141)]
+"values": [Vector2(0, -138.141), Vector2(-20, -141.141), Vector2(0, -138.141)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -382,7 +382,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 1.45, 1.5),
 "transitions": PackedFloat32Array(1, 0.1435874, 0.22531267),
 "update": 0,
-"values": [Vector2(0, -121.141), Vector2(0, -121.141), Vector2(50, -40)]
+"values": [Vector2(0, -138.141), Vector2(0, -138.141), Vector2(50, -57)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -493,7 +493,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.16666667, 1),
 "transitions": PackedFloat32Array(0.12500009, 0.07432548, 0.064704165),
 "update": 0,
-"values": [Vector2(0, -121.141), Vector2(-40, -121.141), Vector2(0, -121.141)]
+"values": [Vector2(0, -138.141), Vector2(-40, -138.141), Vector2(0, -138.141)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -545,7 +545,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0),
 "transitions": PackedFloat32Array(1),
 "update": 0,
-"values": [Vector2(0, -121.14101)]
+"values": [Vector2(0, -138.141)]
 }
 tracks/1/type = "value"
 tracks/1/imported = false
@@ -652,6 +652,12 @@ animations = [{
 "speed": 30.0
 }]
 
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e06d6"]
+blend_mode = 1
+
+[sub_resource type="Gradient" id="Gradient_qf3qf"]
+colors = PackedColorArray(0.69411767, 0.5411765, 1, 1, 0.7686161, 0.49742597, 1, 0)
+
 [sub_resource type="Gradient" id="Gradient_2biqo"]
 colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
 
@@ -685,12 +691,6 @@ scale_max = 2.0
 scale_curve = SubResource("CurveTexture_cdt35")
 alpha_curve = SubResource("CurveTexture_sad8n")
 
-[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_e06d6"]
-blend_mode = 1
-
-[sub_resource type="Gradient" id="Gradient_qf3qf"]
-colors = PackedColorArray(0.69411767, 0.5411765, 1, 1, 0.7686161, 0.49742597, 1, 0)
-
 [node name="Kalkara" type="Node2D"]
 script = ExtResource("1_oymli")
 
@@ -699,31 +699,31 @@ unique_name_in_owner = true
 material = SubResource("CanvasItemMaterial_ywtfl")
 layout_mode = 3
 anchors_preset = 0
-offset_left = -65.0
-offset_top = -245.0
+offset_left = -83.0
+offset_top = -286.0
 offset_right = 86.0
-offset_bottom = 2.0
+offset_bottom = 10.0
 
 [node name="CenterPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(0, -140)
+position = Vector2(0, -138)
 
 [node name="IntentPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(0, -310)
+position = Vector2(0, -309)
 
 [node name="TalkPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(183, -290)
+position = Vector2(112, -295)
 
 [node name="OrbPos" type="Marker2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(0, -292)
+position = Vector2(1, -300)
 
 [node name="Visuals" type="Sprite2D" parent="."]
 unique_name_in_owner = true
-position = Vector2(0, -121.14101)
-scale = Vector2(0.1, 0.1)
+position = Vector2(0, -138.141)
+scale = Vector2(0.115, 0.115)
 texture = ExtResource("1_p1qjb")
 flip_h = true
 
@@ -816,27 +816,15 @@ next/hurt = &"idle"
 
 [node name="FireBurst" type="AnimatedSprite2D" parent="."]
 visible = false
-position = Vector2(29, -261)
+position = Vector2(32, -293.00003)
 scale = Vector2(0.4, 0.4)
 sprite_frames = SubResource("SpriteFrames_lsabr")
 animation = &"fire_burst"
 frame = 10
 
-[node name="BackLight" type="GPUParticles2D" parent="FireBurst"]
-self_modulate = Color(0.69411767, 0.5411765, 1, 1)
-show_behind_parent = true
-material = SubResource("ShaderMaterial_5xvc5")
-scale = Vector2(2.4999998, 2.4999998)
-emitting = false
-amount = 1
-texture = ExtResource("10_asfil")
-lifetime = 0.45
-one_shot = true
-fixed_fps = 60
-process_material = SubResource("ParticleProcessMaterial_r4itp")
-
 [node name="LittleSparks" type="CPUParticles2D" parent="FireBurst"]
 material = SubResource("CanvasItemMaterial_e06d6")
+position = Vector2(-2.5, 0)
 scale = Vector2(2.4999998, 2.4999998)
 emitting = false
 amount = 12
@@ -860,6 +848,19 @@ angle_max = 180.0
 scale_amount_min = 0.01
 scale_amount_max = 0.04
 color_ramp = SubResource("Gradient_qf3qf")
+
+[node name="BackLight" type="GPUParticles2D" parent="FireBurst"]
+self_modulate = Color(0.69411767, 0.5411765, 1, 1)
+show_behind_parent = true
+material = SubResource("ShaderMaterial_5xvc5")
+scale = Vector2(2.4999998, 2.4999998)
+emitting = false
+amount = 1
+texture = ExtResource("10_asfil")
+lifetime = 0.45
+one_shot = true
+fixed_fps = 60
+process_material = SubResource("ParticleProcessMaterial_r4itp")
 
 [node name="FormVfx" type="Control" parent="."]
 unique_name_in_owner = true

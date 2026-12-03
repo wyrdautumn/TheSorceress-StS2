@@ -27,5 +27,6 @@ public static class SorceressKeywords
     [CustomEnum] public static StaticHoverTip MoreNeow;
     [CustomEnum] public static StaticHoverTip ReshuffledSpire;
     [CustomEnum] public static VfxDuration ExtraVeryLong;
+    [CustomEnum] public static VfxDuration LessVeryLong;
     [CustomEnum] public static StaticHoverTip Dance;
 }

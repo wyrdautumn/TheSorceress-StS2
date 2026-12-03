@@ -37,6 +37,11 @@ public class SorcerersGambitPower : TheSorceressModPower
         return Task.CompletedTask;
     }
 
+    public void UpdateDisplay()
+    {
+        InvokeDisplayAmountChanged();
+    }
+
     public override async Task AfterDamageReceived(
         PlayerChoiceContext choiceContext,
         Creature target,

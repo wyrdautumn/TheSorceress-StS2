@@ -48,5 +48,26 @@
   "SORCERESS_GLASS_BOSS_ATTACK_HIGH": "I'll shatter time itself before I give in!",
   "SORCERESS_GLASS_BOSS_ATTACK_LOW": "[jitter]DIE![/jitter]",
   
-  "SORCERESS_QUEEN_BOSS_BLANK_SLATE_BANTER": "[jitter]I AM MY OWN![/jitter]"
+  "SORCERESS_QUEEN_BOSS_BLANK_SLATE_BANTER": "[jitter]I AM MY OWN![/jitter]",
+  
+  "SORCERESS_SHADOWS_BANTER.default": "I'll be borrowing that.",
+  "SORCERESS_SHADOWS_BANTER.wildfire": "...Just make sure you kill something with it.",
+  "SORCERESS_SHADOWS_BANTER.IRONCLAD": "Spare me a few of your flames.",
+  "SORCERESS_SHADOWS_BANTER.SILENT": "I've learned some new tricks from you, sister.",
+  "SORCERESS_SHADOWS_BANTER.REGENT": "Take care, Your Highness. The next thief might steal more than your cards.",
+  "SORCERESS_SHADOWS_BANTER.NECROBINDER": "Perhaps I can dabble in darker magics.",
+  "SORCERESS_SHADOWS_BANTER.DEFECT": "I recall they have a saying about [i]sufficently advanced technology[/i]...",
+  "SORCERESS_SHADOWS_BANTER.FOOL": "In a way, we both speak truth to power.",
+  "SORCERESS_SHADOWS_BANTER.THESORCERESSMOD-THE_SORCERESS_MOD": "At least I know what you have up your sleeve.",
+  "SORCERESS_SHADOWS_BANTER.THEWITCH-WITCH": "Not my usual kind of spell, but I can improvise.",
+  "SORCERESS_SHADOWS_BANTER.BIRDMOD-BIRD_MOD": "Birds of a different feather...",
+  "SORCERESS_SHADOWS_BANTER.THESCALED-THE_SCALED": "I'm just glad he's on our side.",
+  "SORCERESS_SHADOWS_BANTER.THEIUDEX-THE_IUDEX": "I'll take my judgement and aim it at our foe.",
+  "SORCERESS_SHADOWS_BANTER.ALCHEMIST-ALCHEMIST": "I always found poison unreliable. Let's see if I was wrong.",
+  "SORCERESS_SHADOWS_BANTER.THEVALKYRIE-THE_VALKYRIE": "Perhaps we have something to teach each other.",
+  "SORCERESS_SHADOWS_BANTER.THEENGINEER-THE_ENGINEER": "Before the gears of industry grind up my bones, I may as well borrow their toys.",
+  "SORCERESS_SHADOWS_BANTER.AVEMUJICA-AVE_MUJICA": "I'm not sure you girls should be here.",
+  "SORCERESS_SHADOWS_BANTER.THETAILOR-THE_TAILOR": "At least someone here knows how to fix up a hat.",
+  "SORCERESS_SHADOWS_BANTER.MEZOMOD-MEZO_MOD": "Lend me your magic, strange dog.",
+  "SORCERESS_SHADOWS_BANTER.PICKLERFRIGIL-PICKLER_FRIGIL": "Cryomancy? Not a bad card to have up my sleeve."
 }

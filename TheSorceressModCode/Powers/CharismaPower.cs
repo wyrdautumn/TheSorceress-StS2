@@ -42,4 +42,12 @@ public class CharismaPower : TheSorceressModPower
         }
         return 0M;
     }
+
+    public override Task AfterRemoved(Creature oldOwner)
+    {
+        PowerModel? power = Owner.GetPower<SorcerersGambitPower>();
+        if (power != null && power is SorcerersGambitPower gambit)
+            gambit.UpdateDisplay();
+        return Task.CompletedTask;
+    }
 }

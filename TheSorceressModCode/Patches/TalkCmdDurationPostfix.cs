@@ -10,6 +10,8 @@ public class TalkCmdDurationPostfix
     [HarmonyPostfix]
     public static void ExtraVeryLongDurationPostfix(VfxDuration duration, ref double __result)
     {
+        if (duration == SorceressKeywords.LessVeryLong)
+            __result = 4.0;
         if (duration == SorceressKeywords.ExtraVeryLong)
             __result = 5.0;
     }

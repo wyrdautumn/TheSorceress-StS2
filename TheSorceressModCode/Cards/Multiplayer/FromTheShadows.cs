@@ -7,6 +7,7 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
+using MegaCrit.Sts2.Core.Nodes.Vfx;
 using TheSorceressMod.TheSorceressModCode.Cards;
 
 namespace TheSorceressMod.TheSorceressModCode.Cards.Multiplayer;
@@ -50,11 +51,35 @@ public class FromTheShadows() : TheSorceressModCard(0,
         }
         else
         {
-            var card = await CardSelectCmd.FromChooseACardScreen(choiceContext, allyPile.TakeRandom(3,Owner.RunState.Rng.CombatCardSelection).ToList(), Owner);
+            CardModel? card;
+            if (allyPile.Count() < 2)
+            {
+                card = allyPile.FirstOrDefault();
+            }
+            else
+            {
+                card = await CardSelectCmd.FromChooseACardScreen(choiceContext, allyPile.TakeRandom(3,Owner.RunState.Rng.CombatCardSelection).ToList(), Owner);
+            }
             if (card == null)
                 return;
             CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Draw, Owner, CardPilePosition.Top));
         }
+        await CreatureCmd.TriggerAnim(this.Owner.Creature, "Cast", this.Owner.Character.CastAnimDelay);
+        if (Owner.Character is not Character.TheSorceressMod)
+            return;
+        string targetChar = play.Target.Player.Character.Id.Entry;
+        if (targetChar == "THEWILDFIRE-THE_WILDFIRE")
+        {
+            TalkCmd.Play(new LocString("combat_messages", "SORCERESS_SHADOWS_BANTER.wildfire"), play.Target, VfxColor.Purple, SorceressKeywords.LessVeryLong);
+            return;
+        }
+        LocString? banter = LocString.GetIfExists("combat_messages", "SORCERESS_SHADOWS_BANTER." + targetChar);
+        if (banter != null)
+        {
+            TalkCmd.Play(banter, Owner.Creature, VfxColor.Purple, SorceressKeywords.LessVeryLong);
+            return;
+        }
+        TalkCmd.Play(new LocString("combat_messages", "SORCERESS_SHADOWS_BANTER.default"), Owner.Creature, VfxColor.Purple, SorceressKeywords.LessVeryLong);
     }
 
     protected override void OnUpgrade()
