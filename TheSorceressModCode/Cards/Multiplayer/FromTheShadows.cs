@@ -9,6 +9,7 @@ using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using TheSorceressMod.TheSorceressModCode.Cards;
+using TheSorceressMod.TheSorceressModCode.Character;
 
 namespace TheSorceressMod.TheSorceressModCode.Cards.Multiplayer;
 
@@ -65,7 +66,7 @@ public class FromTheShadows() : TheSorceressModCard(0,
             CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Draw, Owner, CardPilePosition.Top));
         }
         await CreatureCmd.TriggerAnim(this.Owner.Creature, "Cast", this.Owner.Character.CastAnimDelay);
-        if (Owner.Character is not Character.TheSorceressMod)
+        if (Owner.Character is not Character.TheSorceressMod || TheSorceressModConfig.SilenceBanter)
             return;
         string targetChar = play.Target.Player.Character.Id.Entry;
         if (targetChar == "THEWILDFIRE-THE_WILDFIRE")

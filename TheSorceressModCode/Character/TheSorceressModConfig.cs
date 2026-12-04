@@ -33,4 +33,5 @@ public class TheSorceressModConfig : SimpleModConfig
     }
 
     public static bool RestorePriestess { get; set; } = false;
+    public static bool SilenceBanter { get; set; } = false;
 }

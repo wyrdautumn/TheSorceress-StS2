@@ -4,5 +4,6 @@
   "THESORCERESSMOD-UNLOCK_SECTION.title": "Sorceress Unlocks",
   "THESORCERESSMOD-ALL_STUFF_UNLOCKED.title": "Unlock",
   "THESORCERESSMOD-UNLOCK_ALL_STUFF.title": "Unlock all Sorceress epochs",
-  "THESORCERESSMOD-RESTORE_PRIESTESS.title": "Restore the High Priestess to her seat of power"
+  "THESORCERESSMOD-RESTORE_PRIESTESS.title": "Restore the High Priestess to her seat of power",
+  "THESORCERESSMOD-SILENCE_BANTER.title": "Remove character dialog during combat"
 }

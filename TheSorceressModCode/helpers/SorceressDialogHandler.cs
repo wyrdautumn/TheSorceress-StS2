@@ -13,6 +13,7 @@ using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Nodes.Vfx;
 using MegaCrit.Sts2.Core.Rooms;
 using MegaCrit.Sts2.Core.ValueProps;
+using TheSorceressMod.TheSorceressModCode.Character;
 
 namespace TheSorceressMod.TheSorceressModCode.helpers;
 
@@ -27,7 +28,7 @@ public class SorceressDialogHandler() : CustomSingletonModel(HookType.Combat)
         if (combatState.RoundNumber == 1 && side == CombatSide.Player)
             attackBantered = false;
         
-        if (side != CombatSide.Player)
+        if (side != CombatSide.Player || TheSorceressModConfig.SilenceBanter)
             return;
 
         Player? sorceress = combatState.Players.FirstOrDefault(p => p.Character is Character.TheSorceressMod);
@@ -171,7 +172,7 @@ public class SorceressDialogHandler() : CustomSingletonModel(HookType.Combat)
     public override Task AfterDamageGiven(PlayerChoiceContext choiceContext, Creature? dealer, DamageResult result, ValueProp props,
         Creature target, CardModel? cardSource)
     {
-        if (dealer == null || dealer.Player == null || dealer.Player.Character is not Character.TheSorceressMod || attackBantered)
+        if (dealer == null || dealer.Player == null || dealer.Player.Character is not Character.TheSorceressMod || attackBantered || TheSorceressModConfig.SilenceBanter)
             return Task.CompletedTask;
         EncounterModel? encounter = dealer.CombatState?.Encounter;
         if (dealer.CombatState == null || encounter == null || encounter.RoomType != RoomType.Boss)
