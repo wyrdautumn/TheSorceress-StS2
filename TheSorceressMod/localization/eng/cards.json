@@ -142,7 +142,7 @@
   "THESORCERESSMOD-PRIME_THE_FIRE.title": "Prime the Fire",
   "THESORCERESSMOD-FLAME_IN_THE_DARK.description": "Deal {Damage:diff()} damage.\nGain {CharismaPower:diff()} [gold]Charisma[/gold].\nIf [gold]Fatal[/gold], permanently increase this [gold]Charisma[/gold] gain by {Increase:diff()}.",
   "THESORCERESSMOD-FLAME_IN_THE_DARK.title": "Flame in the Dark",
-  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "Gain [gold]Combat Advantage[/gold].\nDeal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} additional damage for each card that has [gold]Danced[/gold] this combat.",
+  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} additional damage for each card that has [gold]Danced[/gold] this combat.",
   "THESORCERESSMOD-A_MURDER_OF_ONE.title": "A Murder of One",
   "THESORCERESSMOD-SOUL_REBEL.description": "Deal {Damage:diff()} damage.\n[gold]Exhaust[/gold] all Attacks in your [gold]Discard Pile[/gold].\nIncrease this card's damage by {Extra:diff()} for each card [gold]Exhausted[/gold].",
   "THESORCERESSMOD-SOUL_REBEL.title": "Soul Rebel",

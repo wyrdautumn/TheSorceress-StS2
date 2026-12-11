@@ -5,7 +5,7 @@
   "THESORCERESSMOD-ARCING_FIRE.title": "弧を描く炎",
   "THESORCERESSMOD-AVOID_NOTICE.description": "すべての敵に脱力{WeakPower:diff()}を付与する。",
   "THESORCERESSMOD-AVOID_NOTICE.title": "気配遮断",
-  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "[gold]バトルアドバンテージ[/gold]を得る。\n{CalculatedDamage:diff()}ダメージを与える。\nこの戦闘中に[gold]ダンス[/gold]したカード1枚につき、追加で{ExtraDamage:diff()}ダメージを与える。",
+  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "{CalculatedDamage:diff()}ダメージを与える。\nこの戦闘中に[gold]ダンス[/gold]したカード1枚につき、追加で{ExtraDamage:diff()}ダメージを与える。",
   "THESORCERESSMOD-A_MURDER_OF_ONE.title": "たった一人の殺人",
   "THESORCERESSMOD-A_THOUSAND_MASKS.description": "この戦闘中に[gold]バトルアドバンテージ[/gold]を得た回数分、{Damage:diff()}ダメージを与える。{InCombat:\n{AdvantageCount:plural:ヒット数|ヒット数}：{AdvantageCount:diff()} {AdvantageCount:plural:回|回}|}",
   "THESORCERESSMOD-A_THOUSAND_MASKS.title": "千の仮面",

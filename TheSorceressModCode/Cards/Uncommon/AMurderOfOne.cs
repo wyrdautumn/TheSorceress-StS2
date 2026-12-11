@@ -1,5 +1,4 @@
-﻿using BaseLib.Extensions;
-using BaseLib.Utils;
+﻿using BaseLib.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -8,23 +7,24 @@ using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.ValueProps;
-using TheSorceressMod.TheSorceressModCode.Cards;
 using TheSorceressMod.TheSorceressModCode.Powers;
-using TheSorceressMod.TheSorceressModCode.Relics;
 
-namespace TheSorceressMod.TheSorceressModCode.Cards.Rare;
+namespace TheSorceressMod.TheSorceressModCode.Cards.Uncommon;
 
 public class AMurderOfOne() : TheSorceressModCard(1,
-    CardType.Attack, CardRarity.Rare,
+    CardType.Attack, CardRarity.Uncommon,
     TargetType.AnyEnemy)
 {
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-    new CalculationBaseVar(6),
-    new ExtraDamageVar(3),
+    new CalculationBaseVar(10),
+    new ExtraDamageVar(4),
     new CalculatedDamageVar(ValueProp.Move).WithMultiplier(Calc)
     ];
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [HoverTipFactory.FromPower<CombatAdvantagePower>(), HoverTipFactory.Static(SorceressKeywords.Dance)];
+    
+    public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust, SorceressKeywords.Shadowdance];
+
 
     private static decimal Calc(CardModel card, Creature? arg2)
     {
@@ -33,26 +33,10 @@ public class AMurderOfOne() : TheSorceressModCard(1,
         return ShadowdanceHelper.CardsDanced.Get(card.Owner.PlayerCombatState);
     }
 
-    public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer,
-        CardModel? cardSource, CardPlay? cardPlay)
-    {
-        if (!Owner.HasPower<CombatAdvantagePower>() && cardSource == this)
-        {
-            WickedDagger? relic = Owner.GetRelic<WickedDagger>();
-            if (relic != null)
-            {
-                return 1.75M;
-            }
-            return 1.5M;
-        }
-        return 1M;
-    }
-
     protected override async Task OnPlay(
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await PowerCmd.Apply<CombatAdvantagePower>(choiceContext, Owner.Creature, 1, Owner.Creature, this);
         if (play.Target != null)
             VfxCmd.PlayOnCreatureCenter(play.Target, "vfx/vfx_starry_impact");
         await CommonActions.CardAttack(this, play, vfx: "vfx/vfx_dramatic_stab").Execute(choiceContext);
@@ -61,6 +45,6 @@ public class AMurderOfOne() : TheSorceressModCard(1,
     protected override void OnUpgrade()
     {
         DynamicVars.CalculationBase.UpgradeValueBy(2);
-        DynamicVars.ExtraDamage.UpgradeValueBy(1);
+        DynamicVars.ExtraDamage.UpgradeValueBy(2);
     }
 }

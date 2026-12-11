@@ -142,7 +142,7 @@
   "THESORCERESSMOD-PRIME_THE_FIRE.title": "纵火仪式",
   "THESORCERESSMOD-FLAME_IN_THE_DARK.description": "造成{Damage:diff()}点伤害。\n获得{CharismaPower:diff()}点[gold]魅力[/gold]。\n如果[gold]致命[/gold]，永久将此牌的[gold]魅力[/gold]获得量提高{Increase:diff()}点。",
   "THESORCERESSMOD-FLAME_IN_THE_DARK.title": "暗夜之焰",
-  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "获得[gold]优势[/gold]。\n造成{CalculatedDamage:diff()}点伤害。\n本场战斗中每有一张牌[gold]舞动[/gold]过，额外造成{ExtraDamage:diff()}点伤害。",
+  "THESORCERESSMOD-A_MURDER_OF_ONE.description": "造成{CalculatedDamage:diff()}点伤害。\n本场战斗中每有一张牌[gold]舞动[/gold]过，额外造成{ExtraDamage:diff()}点伤害。",
   "THESORCERESSMOD-A_MURDER_OF_ONE.title": "孤鸦之群",
   "THESORCERESSMOD-SOUL_REBEL.description": "[gold]消耗[/gold]你[gold]弃牌堆[/gold]中所有的攻击牌。\n每[gold]消耗[/gold]一张牌，此牌伤害提高{ExtraDamage:diff()}点。\n造成{CalculatedDamage:diff()}点伤害。",
   "THESORCERESSMOD-SOUL_REBEL.title": "不屈之魂",

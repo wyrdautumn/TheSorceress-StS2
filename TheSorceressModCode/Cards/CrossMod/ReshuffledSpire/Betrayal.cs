@@ -38,7 +38,7 @@ public class Betrayal() : TheSorceressModReshuffledSpireCard(1,
     {
         if (play.Target == null)
             return;
-        await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard((CardModel) this, play).Targeting(play.Target).WithHitFx(tmpSfx: "heavy_attack.mp3").WithHitVfxNode((Func<Creature, Node2D>) (t => (Node2D) NBigSlashVfx.Create(t))).WithHitVfxNode((Func<Creature, Node2D>) (t => (Node2D) NBigSlashImpactVfx.Create(t))).Execute(choiceContext);
+        await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard((CardModel) this, play).Targeting(play.Target).WithHitFx(tmpSfx: "heavy_attack.mp3").WithHitVfxNode((Func<Creature, Node2D>) (t => NBigSlashVfx.Create(t) ?? throw new InvalidOperationException())).WithHitVfxNode((Func<Creature, Node2D>) (t => NBigSlashImpactVfx.Create(t) ?? throw new InvalidOperationException())).Execute(choiceContext);
         PowerModel? charisma = Owner.Creature.GetPower<CharismaPower>();
         if (charisma != null)
             await PowerCmd.Remove(charisma);
