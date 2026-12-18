@@ -8,7 +8,7 @@ using TheSorceressMod.TheSorceressModCode.Powers;
 
 namespace TheSorceressMod.TheSorceressModCode.Cards.Multiplayer;
 
-public class PersistentPrime() : TheSorceressModCard(1,
+public class PersistentPrime() : TheSorceressModCard(2,
     CardType.Power, CardRarity.Rare,
     TargetType.Self)
 {
