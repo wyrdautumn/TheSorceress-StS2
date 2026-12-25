@@ -85,6 +85,8 @@ public class TheSorceressMod : PlaceholderCharacterModel
     public override string CustomRestSiteAnimPath => "res://TheSorceressMod/scenes/sorceress_rest_site.tscn";
     public override string CustomTrailPath => "res://TheSorceressMod/scenes/card_trail_sorceress.tscn";
 
+    public override float PowerUpAnimDelay => 0.35f;
+
     public override string CustomCharacterSelectTransitionPath =>
         "res://TheSorceressMod/images/shaders/sorceress_transition_mat.tres";
 

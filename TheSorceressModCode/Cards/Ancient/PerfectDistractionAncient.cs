@@ -26,7 +26,7 @@ public class PerfectDistractionAncient : TheSorceressModAncientsAwakenedCard
         this.AddExperimentalCardForCustomCharacters(ModelDb.Character<Character.TheSorceressMod>());
     }
     
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PrimedPower>(7)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new PowerVar<PrimedPower>(5)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust];
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [HoverTipFactory.FromPower<PrimedPower>(),HoverTipFactory.Static(SorceressKeywords.Rekindle),..AddAncientsAwakened()];

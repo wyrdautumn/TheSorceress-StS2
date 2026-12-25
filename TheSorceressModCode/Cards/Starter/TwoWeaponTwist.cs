@@ -17,7 +17,7 @@ public class TwoWeaponTwist() : TheSorceressModMoreNeowCard(1,
     CardType.Attack, CardRarity.Token,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new PowerVar<TwoWeaponTwistPower>(2)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new PowerVar<TwoWeaponTwistPower>(2), new HitCountVar(1)];
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [HoverTipFactory.FromPower<StrengthPower>(),..AddMoreNeow()];

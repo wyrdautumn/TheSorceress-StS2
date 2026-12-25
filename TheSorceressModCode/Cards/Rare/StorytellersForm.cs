@@ -22,7 +22,7 @@ public class StorytellersForm() : TheSorceressModCard(3,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CreatureCmd.TriggerAnim(this.Owner.Creature, "Cast", this.Owner.Character.CastAnimDelay);
+        await CreatureCmd.TriggerAnim(this.Owner.Creature, "PowerUp", this.Owner.Character.PowerUpAnimDelay);
         await CommonActions.ApplySelf<StorytellersFormPower>(choiceContext, this);
     }
 

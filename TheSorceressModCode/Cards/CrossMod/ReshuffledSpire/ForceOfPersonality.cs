@@ -22,7 +22,7 @@ public class ForceOfPersonality() : TheSorceressModReshuffledSpireCard(2,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CreatureCmd.TriggerAnim(this.Owner.Creature, "Cast", this.Owner.Character.CastAnimDelay);
+        await CreatureCmd.TriggerAnim(this.Owner.Creature, "PowerUp", this.Owner.Character.PowerUpAnimDelay);
         await CommonActions.ApplySelf<ForceOfPersonalityPower>(choiceContext, this);
         await CommonActions.ApplySelf<CharismaPower>(choiceContext, this);
     }

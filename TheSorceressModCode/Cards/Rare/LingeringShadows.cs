@@ -24,7 +24,7 @@ public class LingeringShadows() : TheSorceressModCard(2,
         PlayerChoiceContext choiceContext,
         CardPlay play)
     {
-        await CreatureCmd.TriggerAnim(this.Owner.Creature, "Cast", this.Owner.Character.CastAnimDelay);
+        await CreatureCmd.TriggerAnim(this.Owner.Creature, "PowerUp", this.Owner.Character.PowerUpAnimDelay);
         await PowerCmd.Apply<LingeringShadowsPower>(choiceContext, Owner.Creature, DynamicVars["LingeringShadowsPower"].BaseValue, Owner.Creature, this);
     }
 

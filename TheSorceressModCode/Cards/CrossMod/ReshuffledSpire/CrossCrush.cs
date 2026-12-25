@@ -15,7 +15,7 @@ public class CrossCrush() : TheSorceressModReshuffledSpireCard(1,
     CardType.Attack, CardRarity.Token,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new PowerVar<VulnerablePower>(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new PowerVar<VulnerablePower>(1), new HitCountVar(1)];
     
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Ethereal,CardKeyword.Exhaust];
     
@@ -38,6 +38,6 @@ public class CrossCrush() : TheSorceressModReshuffledSpireCard(1,
 
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3);
+        DynamicVars.Vulnerable.UpgradeValueBy(1);
     }
 }

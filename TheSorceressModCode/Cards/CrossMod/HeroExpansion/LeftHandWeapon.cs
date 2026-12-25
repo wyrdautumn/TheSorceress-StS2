@@ -21,7 +21,7 @@ public class LeftHandWeapon() : TheSorceressModHeroExpansionCard(2,
 {
     private Decimal _extraDamageFromRightHand;
     
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new HitCountVar(1)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [CardKeyword.Exhaust,CardKeyword.Ethereal];
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [..AddHeroExpansion()];

@@ -13,7 +13,7 @@ public class TwoWeaponTactics() : TheSorceressModCard(0,
     CardType.Attack, CardRarity.Token,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new BlockVar(6, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(6, ValueProp.Move), new BlockVar(6, ValueProp.Move), new HitCountVar(1)];
 
     protected override HashSet<CardTag> CanonicalTags
     {

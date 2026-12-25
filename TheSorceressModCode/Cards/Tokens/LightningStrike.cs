@@ -15,7 +15,7 @@ public class LightningStrike() : TheSorceressModCard(0,
     CardType.Attack, CardRarity.Token,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new CardsVar(1)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(4, ValueProp.Move), new CardsVar(1), new HitCountVar(1)];
     public override IEnumerable<CardKeyword> CanonicalKeywords => [SorceressKeywords.Sorcery, CardKeyword.Ethereal, CardKeyword.Exhaust, SorceressKeywords.Shadowdance];
     protected override HashSet<CardTag> CanonicalTags
     {

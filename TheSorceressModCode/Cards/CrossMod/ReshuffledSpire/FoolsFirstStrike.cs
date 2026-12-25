@@ -14,7 +14,7 @@ public class FoolsFirstStrike() : TheSorceressModReshuffledSpireCard(0,
     CardType.Attack, CardRarity.Uncommon,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new HitCountVar(1)];
     
     protected override IEnumerable<IHoverTip> ExtraHoverTips =>
         [..AddReshuffledSpire(),HoverTipFactory.FromCard<FoolsFinisher>(IsUpgraded)];

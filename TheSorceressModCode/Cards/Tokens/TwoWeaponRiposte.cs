@@ -21,7 +21,7 @@ public class TwoWeaponRiposte() : TheSorceressModCard(1,
     CardType.Attack, CardRarity.Token,
     TargetType.AnyEnemy)
 {
-    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move)];
+    protected override IEnumerable<DynamicVar> CanonicalVars => [new DamageVar(8, ValueProp.Move), new HitCountVar(1)];
     
     protected override HashSet<CardTag> CanonicalTags
     {
