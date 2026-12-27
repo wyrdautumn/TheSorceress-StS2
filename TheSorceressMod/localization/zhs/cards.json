@@ -204,7 +204,7 @@
   "THESORCERESSMOD-FROM_THE_SHADOWS.title": "影子把戏",
   "THESORCERESSMOD-PERSISTENT_PRIME.description": "[gold]点燃[/gold]持续到回合结束。当[gold]点燃[/gold]消退时，造成等量伤害。",
   "THESORCERESSMOD-PERSISTENT_PRIME.title": "无情点燃",
-  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "对所有敌人造成{Damage:diff()}点伤害{hits:plural:|，重复{hits:diff()}次}。\n对所有敌人施加{WeakPower:diff()}层[gold]虚弱[/gold]。\n将[gold]{IfUpgraded:show:双武器·战术+|双武器·战术}[/gold]加入其他每位玩家的手牌。",
+  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "对所有敌人造成{Damage:diff()}点伤害{HitCount:plural:|，重复{HitCount:diff()}次}。\n对所有敌人施加{WeakPower:diff()}层[gold]虚弱[/gold]。\n将[gold]{IfUpgraded:show:双武器·战术+|双武器·战术}[/gold]加入其他每位玩家的手牌。",
   "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.title": "双武器·压制",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n造成{Damage:diff()}点伤害{HitCount:plural:|，重复{HitCount:diff()}次}。",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.title": "双武器·战术",

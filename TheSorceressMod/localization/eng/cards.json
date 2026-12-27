@@ -204,7 +204,7 @@
   "THESORCERESSMOD-FROM_THE_SHADOWS.title": "From the Shadows",
   "THESORCERESSMOD-PERSISTENT_PRIME.description": "[gold]Prime[/gold] lasts until the end of the turn. When [gold]Prime[/gold] wears off, deal that much damage.",
   "THESORCERESSMOD-PERSISTENT_PRIME.title": "Relentless Prime",
-  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "Deal {Damage:diff()} damage to ALL enemies{hits:plural:| {hits:diff()} times}.\nApply {WeakPower:diff()} [gold]Weak[/gold] to ALL enemies.\nAdd [gold]{IfUpgraded:show:Second Hand Tactics+|Second Hand Tactics}[/gold] to each other player's hand.",
+  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "Deal {Damage:diff()} damage to ALL enemies{HitCount:plural:| {HitCount:diff()} times}.\nApply {WeakPower:diff()} [gold]Weak[/gold] to ALL enemies.\nAdd [gold]{IfUpgraded:show:Second Hand Tactics+|Second Hand Tactics}[/gold] to each other player's hand.",
   "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.title": "Second Hand Suppression",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.description": "Gain {Block:diff()} [gold]Block[/gold].\nDeal {Damage:diff()} damage{HitCount:plural:| {HitCount:diff()} times}.",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.title": "Second Hand Tactics",

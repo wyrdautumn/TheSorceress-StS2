@@ -259,7 +259,7 @@
   "THESORCERESSMOD-TWO_WEAPON_RIPOSTE.title": "双刃の反撃",
   "THESORCERESSMOD-TWO_WEAPON_SORCERY.description": "すべての敵に{Damage:diff()}ダメージを{HitCount:choose(2):2回|{HitCount:diff()}回}与える。\n次のターン、[gold]二刀の連爆[/gold]を[gold]手札[/gold]に加える。",
   "THESORCERESSMOD-TWO_WEAPON_SORCERY.title": "二刀の魔術",
-  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "すべての敵に{Damage:diff()}ダメージを{hits:plural:|{hits:diff()}回}与える。\nすべての敵に脱力{WeakPower:diff()}を付与する。\n他の各プレイヤーの手札に[gold]{IfUpgraded:show:二手戦術+|二手戦術}[/gold]を加える。",
+  "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.description": "すべての敵に{Damage:diff()}ダメージを{HitCount:plural:|{HitCount:diff()}回}与える。\nすべての敵に脱力{WeakPower:diff()}を付与する。\n他の各プレイヤーの手札に[gold]{IfUpgraded:show:二手戦術+|二手戦術}[/gold]を加える。",
   "THESORCERESSMOD-TWO_WEAPON_SUPPRESSION.title": "二の手による制圧",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n{Damage:diff()}ダメージを{HitCount:plural:|{HitCount:diff()}回}与える。",
   "THESORCERESSMOD-TWO_WEAPON_TACTICS.title": "二手戦術",
