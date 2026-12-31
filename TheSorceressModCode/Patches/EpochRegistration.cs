@@ -4,7 +4,8 @@ using TheSorceressMod.TheSorceressModCode.Epochs;
 
 namespace TheSorceressMod.TheSorceressModCode.Patches;
 
-//I'm heavily lifting all this epoch stuff from mremingtonb's work on the Hermit port cuz I would not have figured it out myself.
+// The epoch implementation was originally copied from mremingtonb's early Hermit port, but it's become clear to me since then that code was largely if not entirely AI-produced.
+// So I've gone back and rewritten it all to be if nothing else way more clean and readable.
 
 public static class EpochRegistration
 {
@@ -27,80 +28,34 @@ public static class EpochRegistration
 
     private static void RegisterEpochModels()
     {
-        try
+        foreach (var type in SorceressEpochTypes)
         {
-            var epochType = typeof(EpochModel);
-            var epochDictField = epochType.GetField("_epochTypeDictionary", BindingFlags.Static | BindingFlags.NonPublic);
-            var typeToIdField = epochType.GetField("_typeToIdDictionary", BindingFlags.Static | BindingFlags.NonPublic);
-            var allIdsField = epochType.GetField("_allEpochIds", BindingFlags.Static | BindingFlags.NonPublic);
-            var allEpochsField = epochType.GetField("_allEpochs", BindingFlags.Static | BindingFlags.NonPublic);
+            EpochModel? epoch = (EpochModel?)Activator.CreateInstance(type);
+            if (epoch == null)
+                continue;
+            string id = epoch.Id;
 
-            if (epochDictField == null || typeToIdField == null)
+            if (EpochModel._epochTypeDictionary.ContainsKey(id))
             {
-                MainFile.Logger.Error("Could not find EpochModel static dictionaries via reflection!");
-                return;
+                continue;
             }
 
-            var epochDict = (Dictionary<string, Type>)epochDictField.GetValue(null)!;
-            var typeToId = (Dictionary<Type, string>)typeToIdField.GetValue(null)!;
-            var allEpochs = (List<Type>)allEpochsField!.GetValue(null);
-
-            foreach (var type in SorceressEpochTypes)
-            {
-                var epoch = (EpochModel)Activator.CreateInstance(type)!;
-                string id = epoch.Id;
-
-                if (epochDict.ContainsKey(id))
-                {
-                    MainFile.Logger.Info($"Epoch {id} already registered, skipping.");
-                    continue;
-                }
-
-                epochDict[id] = type;
-                typeToId[type] = id;
-                allEpochs!.Add(type);
-                MainFile.Logger.Info($"Registered epoch: {id}");
-            }
-
-            allIdsField?.SetValue(null, null);
-            MainFile.Logger.Info($"Registered {SorceressEpochTypes.Length} Sorceress epochs successfully.");
+            EpochModel._epochTypeDictionary[id] = type;
+            EpochModel._typeToIdDictionary[type] = id;
+            EpochModel._allEpochs.Add(type);
         }
-        catch (Exception ex)
-        {
-            MainFile.Logger.Error($"Failed to register Sorceress epochs: {ex}");
-        }
+        EpochModel._allEpochIds = null;
+        MainFile.Logger.Info("Sorceress Epochs registered");
     }
 
     private static void RegisterStoryModel()
     {
-        try
+        string storyId = SorceressStory.PublicId;
+        if (StoryModel._storyTypeDictionary.ContainsKey(storyId))
         {
-            var storyType = typeof(StoryModel);
-            var storyDictField = storyType.GetField("_storyTypeDictionary", BindingFlags.Static | BindingFlags.NonPublic);
-
-            if (storyDictField == null)
-            {
-                MainFile.Logger.Error("Could not find StoryModel._storyTypeDictionary via reflection!");
-                return;
-            }
-
-            var storyDict = (Dictionary<string, Type>)storyDictField.GetValue(null)!;
-            var story = new SorceressStory();
-            var idProp = storyType.GetProperty("Id", BindingFlags.Instance | BindingFlags.NonPublic)!;
-            string storyId = (string)idProp.GetValue(story)!;
-
-            if (storyDict.ContainsKey(storyId))
-            {
-                MainFile.Logger.Info($"Story {storyId} already registered, skipping.");
-                return;
-            }
-
-            storyDict[storyId] = typeof(SorceressStory);
-            MainFile.Logger.Info($"Registered Sorceress story: {storyId}");
+            return;
         }
-        catch (Exception ex)
-        {
-            MainFile.Logger.Error($"Failed to register Sorceress story: {ex}");
-        }
+        StoryModel._storyTypeDictionary[storyId] = typeof(SorceressStory);
+        MainFile.Logger.Info("Sorceress Story registered");
     }
 }

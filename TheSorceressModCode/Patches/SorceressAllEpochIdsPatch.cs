@@ -16,20 +16,17 @@ public static class SorceressAllEpochIdsPatch
             __result = _patchedList;
             return;
         }
-
         var list = new List<string>(__result);
         bool changed = false;
-
         foreach (var type in EpochRegistration.SorceressEpochTypes)
         {
-            var epoch = (EpochModel)Activator.CreateInstance(type)!;
-            if (!list.Contains(epoch.Id))
+            EpochModel? epoch = (EpochModel?)Activator.CreateInstance(type);
+            if (epoch != null && !list.Contains(epoch.Id))
             {
                 list.Add(epoch.Id);
                 changed = true;
             }
         }
-
         if (changed)
         {
             _patchedList = list.AsReadOnly();

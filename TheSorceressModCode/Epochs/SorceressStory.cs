@@ -4,7 +4,8 @@ namespace TheSorceressMod.TheSorceressModCode.Epochs;
 
 public class SorceressStory : StoryModel
 {
-    protected override string Id => "SORCERESS";
+    public const string PublicId = "SORCERESS";
+    protected override string Id => PublicId;
 
     public override EpochModel[] Epochs =>
     [
