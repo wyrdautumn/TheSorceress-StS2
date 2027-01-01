@@ -115,11 +115,11 @@ public class TheSorceressMod : PlaceholderCharacterModel
         int index2 = index1 + 1;
         span[index2] = "vfx/vfx_attack_blunt";
         int index3 = index2 + 1;
-        span[index3] = "vfx/vfx_bloody_impact";
+        span[index3] = "vfx/vfx_starry_impact";
         int index4 = index3 + 1;
-        span[index4] = "vfx/vfx_fire_burst";
+        span[index4] = "vfx/vfx_bloody_impact";
         int index5 = index4 + 1;
-        span[index5] = "vfx/vfx_rock_shatter";
+        span[index5] = "vfx/vfx_fire_burst";
         return list;
     }
 }

@@ -254,7 +254,7 @@
   "THESORCERESSMOD-BLANK_SLATE.title": "净化",
   "THESORCERESSMOD-MAGUS_TOME.description": "获得{Block:diff()}点[gold]格挡[/gold]。\n下回合，抽{Cards:diff()}张牌。",
   "THESORCERESSMOD-MAGUS_TOME.title": "整备先机",
-  "THESORCERESSMOD-ENSORCELL.description": "将你[gold]手牌[/gold]中的一张牌变为[gold]巫术[/gold]牌。\n本回合获得{EnsorcellPower}点[gold]魅力[/gold]。",
+  "THESORCERESSMOD-ENSORCELL.description": "将你[gold]手牌[/gold]中的一张牌变为[gold]巫术[/gold]牌。\n本回合获得{EnsorcellPower:diff()}点[gold]魅力[/gold]。",
   "THESORCERESSMOD-ENSORCELL.title": "蛊惑术",
   "THESORCERESSMOD-FOOLS_FIRST_STRIKE.description": "造成{Damage:diff()}点伤害{HitCount:plural:|，重复{HitCount:diff()}次}。\n将[gold]{IfUpgraded:show:愚法·终结+|愚法·终结}[/gold]加入你的[gold]手牌[/gold]。",
   "THESORCERESSMOD-FOOLS_FIRST_STRIKE.title": "愚法·先攻",

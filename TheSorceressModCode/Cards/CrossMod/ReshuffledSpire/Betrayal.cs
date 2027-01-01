@@ -1,4 +1,5 @@
-﻿using Godot;
+﻿using BaseLib.Abstracts;
+using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -39,6 +40,12 @@ public class Betrayal() : TheSorceressModReshuffledSpireCard(1,
         if (play.Target == null)
             return;
         await DamageCmd.Attack(DynamicVars.CalculatedDamage).FromCard((CardModel) this, play).Targeting(play.Target).WithHitFx(tmpSfx: "heavy_attack.mp3").WithHitVfxNode((Func<Creature, Node2D>) (t => NBigSlashVfx.Create(t) ?? throw new InvalidOperationException())).WithHitVfxNode((Func<Creature, Node2D>) (t => NBigSlashImpactVfx.Create(t) ?? throw new InvalidOperationException())).Execute(choiceContext);
+        List<PowerModel> temps = Owner.Creature.Powers.Where(p =>
+            p is CustomTemporaryPowerModel tempPower && tempPower.InternallyAppliedPower is CharismaPower).ToList();
+        foreach (PowerModel power in temps)
+        {
+            await PowerCmd.Remove(power);
+        }
         PowerModel? charisma = Owner.Creature.GetPower<CharismaPower>();
         if (charisma != null)
             await PowerCmd.Remove(charisma);

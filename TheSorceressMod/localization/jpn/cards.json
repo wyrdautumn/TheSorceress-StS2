@@ -69,7 +69,7 @@
   "THESORCERESSMOD-ELDRITCH_BLADE.title": "異界の刃",
   "THESORCERESSMOD-EMBER.description": "[gold]点火準備[/gold]{PrimedPower:diff()}を付与する。\nカードを1枚[gold]廃棄[/gold]する。",
   "THESORCERESSMOD-EMBER.title": "残り火",
-  "THESORCERESSMOD-ENSORCELL.description": "[gold]手札[/gold]のカード1枚を[gold]魔術[/gold]にする。\nターン終了時まで、カリスマ{EnsorcellPower}を得る。",
+  "THESORCERESSMOD-ENSORCELL.description": "[gold]手札[/gold]のカード1枚を[gold]魔術[/gold]にする。\nターン終了時まで、カリスマ{EnsorcellPower:diff()}を得る。",
   "THESORCERESSMOD-ENSORCELL.title": "魅了する",
   "THESORCERESSMOD-ENSORCELLED_BLADE.description": "{Damage:diff()}ダメージを与える。\n次に[gold]魔術[/gold]をプレイしたとき、{Energy:energyIcons()}を得る。",
   "THESORCERESSMOD-ENSORCELLED_BLADE.title": "魅惑の刃",

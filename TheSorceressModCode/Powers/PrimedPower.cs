@@ -27,8 +27,6 @@ public class PrimedPower : TheSorceressModPower
     
     public override Task BeforeAttack(AttackCommand command)
     {
-        if (command.IsSingleTargeted && command.CardPlay != null && command.CardPlay.Target != Owner || !command.DamageProps.IsPoweredAttack())
-            return Task.CompletedTask;
         foreach (Creature enemy in CombatState.GetOpponentsOf(Owner))
         {
             if (enemy.HasPower<PersistentPrimePower>())
@@ -57,7 +55,7 @@ public class PrimedPower : TheSorceressModPower
                 return Amount;
             }
         }
-        return internalData.commandToModify != null && cardSource != null && cardSource != internalData.commandToModify.ModelSource || internalData.commandToModify != null && internalData.commandToModify.Attacker != dealer ? 0M : Amount;
+        return internalData.commandToModify != null && cardSource != internalData.commandToModify.ModelSource || internalData.commandToModify != null && internalData.commandToModify.Attacker != dealer ? 0M : Amount;
     }
 
     public override async Task AfterAttack(PlayerChoiceContext choiceContext, AttackCommand command)
